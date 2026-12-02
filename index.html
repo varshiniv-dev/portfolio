@@ -1,200 +1,488 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Varshini V | CSE Student, Frontend, Python & AI/ML Prototypes</title>
-<meta name="description" content="Portfolio of Varshini V, a Computer Science Engineering student in Mandya building interactive web experiences, Flask apps and AI/ML project prototypes.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varshini V — Computer Science, Software Development, AI/ML</title>
+  <meta name="description" content="Portfolio of Varshini V, a Computer Science Engineering student building web applications, Python projects and AI/ML prototypes.">
+  <meta name="theme-color" content="#070305">
+  <meta property="og:title" content="Varshini V — Building with logic. Creating with curiosity.">
+  <meta property="og:description" content="CSE student working across software development, AI/ML and creative technology.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://varshiniv-dev.github.io/portfolio/">
+  <meta property="og:image" content="https://varshiniv-dev.github.io/portfolio/assets/portrait.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="warp"><feTurbulence type="fractalNoise" baseFrequency=".006 .012" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="60"/></filter></svg>
-<div class="ambient" id="ambient" data-mood="hero" aria-hidden="true">
-  <div class="shift">
-    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
-  </div>
-  <div class="words">
-    <span class="w w1" data-t="CREATE" data-show="hero contact">CREATE</span>
-    <span class="w w2" data-t="DREAM" data-show="story path">DREAM</span>
-    <span class="w w3" data-t="BUILD" data-show="work">BUILD</span>
-    <span class="w w4" data-t="CODE" data-show="lab">CODE</span>
-    <span class="w w5" data-t="EXPLORE" data-show="concept">EXPLORE</span>
-  </div>
-  <div class="dots"></div><div class="grain"></div><div class="vig"></div>
+
+<!-- Ornate Couture Butterfly Symbol -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="bfWingFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7DCE4" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#C92A53" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#4A0718" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="bfGoldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE7EE"/>
+      <stop offset="45%" stop-color="#E87A96"/>
+      <stop offset="100%" stop-color="#8A1432"/>
+    </linearGradient>
+  </defs>
+  <symbol id="bf" viewBox="0 0 100 80">
+    <!-- Left Wing Assembly -->
+    <g class="bf-wing bf-left">
+      <path d="M49 38 C39 14, 15 4, 6 14 C1 20, 4 31, 15 36 C25 40, 38 40, 49 39 Z"
+            fill="url(#bfWingFill)" stroke="url(#bfGoldStroke)" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M49 40 C37 41, 18 44, 14 54 C11 61, 16 69, 23 68 C26 67, 27 72, 30 71 C34 70, 33 64, 37 61 C43 56, 47 48, 49 41 Z"
+            fill="url(#bfWingFill)" stroke="url(#bfGoldStroke)" stroke-width="1.3" stroke-linejoin="round"/>
+      <path d="M47 38 C35 26, 22 19, 10 18 M46 39 C32 33, 19 30, 11 29 M46 41 C35 48, 26 57, 21 63"
+            stroke="url(#bfGoldStroke)" stroke-width="0.7" opacity="0.75" fill="none"/>
+      <path d="M16 22 C21 23, 25 25, 29 28" stroke="#FCE7EE" stroke-width="0.65" opacity="0.65" fill="none"/>
+      <circle cx="14" cy="19" r="2" fill="#FCE7EE" opacity="0.9"/>
+      <circle cx="20" cy="56" r="1.6" fill="#E87A96" opacity="0.9"/>
+      <circle cx="28" cy="63" r="1.1" fill="#FCE7EE" opacity="0.8"/>
+    </g>
+
+    <!-- Right Wing Assembly -->
+    <g class="bf-wing bf-right">
+      <path d="M51 38 C61 14, 85 4, 94 14 C99 20, 96 31, 85 36 C75 40, 62 40, 51 39 Z"
+            fill="url(#bfWingFill)" stroke="url(#bfGoldStroke)" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M51 40 C63 41, 82 44, 86 54 C89 61, 84 69, 77 68 C74 67, 73 72, 70 71 C66 70, 67 64, 63 61 C57 56, 53 48, 51 41 Z"
+            fill="url(#bfWingFill)" stroke="url(#bfGoldStroke)" stroke-width="1.3" stroke-linejoin="round"/>
+      <path d="M53 38 C65 26, 78 19, 90 18 M54 39 C68 33, 81 30, 89 29 M54 41 C65 48, 74 57, 79 63"
+            stroke="url(#bfGoldStroke)" stroke-width="0.7" opacity="0.75" fill="none"/>
+      <path d="M84 22 C79 23, 75 25, 71 28" stroke="#FCE7EE" stroke-width="0.65" opacity="0.65" fill="none"/>
+      <circle cx="86" cy="19" r="2" fill="#FCE7EE" opacity="0.9"/>
+      <circle cx="80" cy="56" r="1.6" fill="#E87A96" opacity="0.9"/>
+      <circle cx="72" cy="63" r="1.1" fill="#FCE7EE" opacity="0.8"/>
+    </g>
+
+    <!-- Sculpted Thorax, Abdomen & Curled Antennae -->
+    <ellipse cx="50" cy="42" rx="1.8" ry="13" fill="url(#bfGoldStroke)"/>
+    <circle cx="50" cy="26" r="2.2" fill="#FCE7EE"/>
+    <path d="M49 25 C45 15, 38 11, 34 14 C32.5 15, 34 17, 36 16"
+          fill="none" stroke="#FCE7EE" stroke-width="1" stroke-linecap="round"/>
+    <path d="M51 25 C55 15, 62 11, 66 14 C67.5 15, 66 17, 64 16"
+          fill="none" stroke="#FCE7EE" stroke-width="1" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<!-- Ambient Burgundy Spotlight & Film Grain -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Scroll-Changing Inspiring Background Words -->
+<div class="bg-word-stage" aria-hidden="true">
+  <span class="bg-word is-active" id="bgWordA">CURIOSITY</span>
+  <span class="bg-word" id="bgWordB">LOGIC</span>
 </div>
-<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- Loader & Progress Bar -->
+<div class="loader" id="loader" aria-hidden="true"><svg viewBox="0 0 100 80"><use href="#bf"/></svg></div>
 <a class="skip" href="#work">Skip to projects</a>
-<header class="nav">
-  <a class="logo" href="#top" aria-label="Varshini V, home">V.</a>
+<div class="bar" id="bar" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#home" aria-label="Varshini V, home">
+    <svg viewBox="0 0 100 80" aria-hidden="true"><use href="#bf"/></svg>
+    <span>Varshini V</span>
+  </a>
   <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav id="menu" aria-label="Main">
-    <a href="#story">Story</a><a href="#work">Projects</a><a href="#lab">AI lab</a><a href="#concept">Concept</a><a href="#path">Experience</a><a href="#contact">Contact</a>
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#work">Projects</a>
+    <a href="#lab">AI&nbsp;Lab</a>
+    <a href="#skills">Skills</a>
+    <a href="#recognition">Recognition</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#beyond">Beyond code</a>
+    <a href="#footprint">Footprint</a>
+    <a href="#contact">Contact</a>
   </nav>
 </header>
 
-<main id="top">
-<section class="hero" data-mood="hero">
-    <div class="wrap hero-in">
+<main>
+<section class="hero" id="home" data-bg-word="CURIOSITY">
+  <div class="wrap hero-grid">
     <div class="hero-copy">
-    <p class="boot" id="boot" aria-hidden="true">&gt; booting profile…</p>
-    <h1><span class="hi">Hi, I'm</span>Varshini&nbsp;V.</h1>
-    <p class="role">Computer Science Engineering student</p>
-    <p class="focus">Frontend Development · Python · AI/ML Project Prototypes</p>
-    <p class="lede">I build interactive web experiences and practical Python/AI applications while exploring the intersection of technology, creativity, and product design.</p>
-    <div class="cta">
-      <a class="btn primary mag" href="#work">Explore my work</a>
-      <a class="btn mag" href="assets/Varshini_V-Resume.pdf" target="_blank" rel="noopener">View resume</a>
-    </div>
-    <p class="soc"><a href="https://github.com/varshiniv-dev" target="_blank" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/in/varshini-v-cs/" target="_blank" rel="noopener">LinkedIn</a></p>
-    </div>
-    <div class="hero-art" id="heroArt">
-      <div class="orbit">
-        <svg class="ring r-out" viewBox="0 0 400 400" aria-hidden="true"><defs><path id="circ" d="M200,200 m-170,0 a170,170 0 1,1 340,0 a170,170 0 1,1 -340,0"/></defs><text><textPath href="#circ" textLength="1060" lengthAdjust="spacing">FRONTEND • PYTHON • AI/ML • CREATIVE CODE • BUILD • LEARN • </textPath></text></svg>
-        <svg class="ring r-mid" viewBox="0 0 400 400" aria-hidden="true"><circle class="l" cx="200" cy="200" r="150"/><g class="mk"><circle cx="350" cy="200" r="3.2"/><circle cx="173.9" cy="347.7" r="2.4"/><circle cx="275" cy="70.1" r="2.4"/><circle class="bl" cx="77.1" cy="113.9" r="3.6"/><path d="M196 52h8M200 48v8M52 200h8M56 196v8"/></g></svg>
-        <svg class="ring r-in" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="134"/></svg>
-        <figure class="portrait hero-portrait"><img src="assets/me.jpeg" width="1080" height="1080" fetchpriority="high" alt="Portrait of Varshini V, a black and white photo of her smiling in glasses and making a peace sign"></figure>
+      <p class="mono eyebrow">Computer Science · Software Development · AI/ML · Creative Technology</p>
+      <h1>Building with logic.<br><em>Creating with curiosity.</em></h1>
+      <p class="lede">I'm Varshini V, a Computer Science Engineering student. I learn by building: web interfaces, Python applications and small AI prototypes, with a soft spot for things that feel designed, not just functional.</p>
+      <div class="cta">
+        <a class="btn solid" href="#work">Explore my work</a>
+        <a class="btn" href="assets/Varshini_V-Resume.pdf" target="_blank" rel="noopener">Resume</a>
       </div>
+      <p class="soc">
+        <a href="https://github.com/varshiniv-dev" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/varshini-v-cs/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:varshiniv.dev@gmail.com">Email</a>
+      </p>
+    </div>
+
+    <!-- Round Portrait with Orbiting Contents Around It (Portrait Stays Upright) -->
+    <figure class="portrait" id="portraitStage">
+      <div class="orbit-system" aria-hidden="true">
+        <div class="orbit-ring orbit-outer" id="orbitOuter">
+          <span class="orbit-node n1"></span>
+          <span class="orbit-node n2"></span>
+          <span class="orbit-node n3"></span>
+          <span class="orbit-tag t1 mono">AI / ML</span>
+          <span class="orbit-tag t2 mono">PYTHON</span>
+        </div>
+
+        <svg class="orbit-text-svg" id="orbitText" viewBox="0 0 500 500">
+          <defs>
+            <path id="orbitCirclePath" d="M 250, 250 m -224, 0 a 224,224 0 1,1 448,0 a 224,224 0 1,1 -448,0"/>
+          </defs>
+          <text class="mono">
+            <textPath href="#orbitCirclePath" startOffset="0%">
+              ✦ CREATIVE TECHNOLOGIST ✦ LOGIC &amp; CURIOSITY ✦ FULL-STACK &amp; AI PROTOTYPES ✦
+            </textPath>
+          </text>
+        </svg>
+      </div>
+
+      <div class="arch round-pic" id="portraitArch">
+        <img src="assets/portrait.webp" width="900" height="900" fetchpriority="high" alt="Black and white portrait of Varshini V, smiling in glasses and making a peace sign">
+      </div>
+      <svg class="bf bf-hero" viewBox="0 0 100 80" aria-hidden="true" data-drift="0.08"><use href="#bf"/></svg>
+      <figcaption class="mono">Varshini V — CSE, GMIT Mandya · 2028</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="about" class="wrap sec" data-bg-word="CRAFT">
+  <p class="mono label">01 — About</p>
+  <div class="about">
+    <h2 class="rv">I learn best<br>by <em>making things.</em></h2>
+    <div class="rv prose">
+      <p>I started with websites and Python, then moved into Flask, data analysis, machine learning and small AI applications. What keeps me going is the moment an idea turns into something you can click, break and fix.</p>
+      <p>I'm still a student, and I'm using this stretch to go deeper: Node.js, Express, PostgreSQL, data structures, stronger Python, ML and RAG. I'm most drawn to products that make technology feel more engaging for students.</p>
+      <p>Creativity is how I think about technology. I crochet, paint, sing, take photographs and read, and I notice the same instincts at work in all of it: composition, patience, and caring about small details.</p>
+      <dl class="facts mono">
+        <div><dt>Studying</dt><dd>B.E. Computer Science, VTU</dd></div>
+        <div><dt>College</dt><dd>GMIT, Mandya</dd></div>
+        <div><dt>Graduating</dt><dd>2028</dd></div>
+        <div><dt>CGPA</dt><dd>Expected 2028</dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
-<section id="story" data-mood="story" class="wrap split">
-  <div>
-    <h2>I learn by building.</h2>
-    <p>I started with websites and Python. Then Flask, data analysis, machine learning and small AI applications. I like it best when working software also feels like somewhere you want to be.</p>
-    <p>I'm still a student, and I'm using this year to go deeper: Node.js, Express, PostgreSQL, DSA, stronger Python, ML and RAG. I'm most drawn to products that make technology more engaging for students.</p>
-  </div>
-    <dl class="sys" aria-label="Profile summary">
-    <div><dt>name</dt><dd>Varshini V</dd></div>
-    <div><dt>role</dt><dd>CSE student</dd></div>
-    <div><dt>focus</dt><dd>Web + Python + AI</dd></div>
-    <div><dt>location</dt><dd>Mandya, India</dd></div>
-    <div><dt>cgpa</dt><dd>7.71 / 10 after 4 semesters</dd></div>
-    <div><dt>graduation</dt><dd>2028 (VTU, GMIT)</dd></div>
-    <div><dt>status</dt><dd class="live">learning, building</dd></div>
-  </dl>
-</section>
-
-<section id="work" data-mood="work" class="wrap">
-  <h2>Selected projects</h2>
-  <article class="proj lead tilt">
-    <div class="vis v-rag" aria-hidden="true"><b>Q:</b> What does section 3 say about refunds?<br><i>retrieved: page 7, page 9</i><br><b>A:</b> answer built from those passages</div>
-    <div class="body">
-      <p class="tag-line">RAG application, AI prototype. My strongest project.</p>
-      <h3>Ask My PDF Bot</h3>
-      <p>A PDF question-answering prototype. It extracts text, chunks it, creates embeddings, retrieves the most relevant passages and answers from that context. Every answer shows the source pages it used.</p>
-      <ul class="tags"><li>Python</li><li>Streamlit</li><li>PyMuPDF</li><li>SentenceTransformers</li><li>FAISS</li><li>Gemini / extractive fallback</li></ul>
-      <p class="links"><a class="btn primary" href="https://05-pdf-rag-bot.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/varshiniv-dev/05_pdf_rag_bot" target="_blank" rel="noopener">GitHub</a></p>
-    </div>
-  </article>
-  <article class="proj lead tilt flip">
-    <div class="vis v-quest" aria-hidden="true"><span>LV 4</span><div class="xp"><em></em></div><small>quest complete: +120 XP</small></div>
-    <div class="body">
-      <p class="tag-line">Creative frontend, learning platform</p>
-      <h3>CodexQuest</h3>
-      <p>A coding-learning platform built around RPG progression: quests, XP, levels, badges, a leaderboard and profile/dashboard concepts, with the Monaco Editor for writing code in the page. A frontend project, with no production backend.</p>
-      <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Monaco Editor</li></ul>
-      <p class="links"><a class="btn primary" href="https://varshiniv-dev.github.io/codexquest/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/varshiniv-dev/codexquest" target="_blank" rel="noopener">GitHub</a></p>
-    </div>
-  </article>
-  <div class="pair">
-    <article class="proj small tilt">
-      <div class="vis v-bus" aria-hidden="true"><span class="dot"></span><span class="route"></span><small>simulated</small></div>
-      <h3>Campus Transport Management System</h3>
-      <p class="tag-line">Flask dashboard prototype</p>
-      <p>Explores simulated bus location updates, traffic, delay estimates, emergency alerts, overspeed and breakdown scenarios. All tracking and emergencies are simulated; there is no real GPS and no public deployment.</p>
-      <ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-      <p class="links"><a class="btn" href="https://github.com/varshiniv-dev/campus-transport-management-system" target="_blank" rel="noopener">GitHub</a></p>
-    </article>
-    <article class="proj small tilt">
-      <div class="vis v-iv" aria-hidden="true"><span>#</span><span>#</span><span>#</span></div>
-      <h3>InterestVerse</h3>
-      <p class="tag-line">Community platform concept</p>
-      <p>Built during my college frontend training. Explores interest-based communities, interactive UI, gamified interaction and a dark/neon visual style.</p>
-      <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-      <p class="links"><a class="btn" href="https://varshiniv-dev.github.io/InterestVerse-Community-Platform/" target="_blank" rel="noopener">Live site</a></p>
-    </article>
-  </div>
-</section>
-
-<section id="lab" data-mood="lab" class="wrap">
-  <h2>AI &amp; ML lab</h2>
-  <p class="sub">Four learning prototypes from my AI internship. Educational, built on demo or synthetic data where applicable, not production systems.</p>
-  <div class="lab">
-    <details><summary>Fraud detection</summary><p>Fraud-risk classification and model evaluation.</p></details>
-    <details><summary>Dynamic pricing</summary><p>An educational pricing prediction prototype.</p></details>
-    <details><summary>Medical image classification</summary><p>An image classification prototype on demo data. It is not a diagnostic system and has no clinical validation.</p></details>
-    <details><summary>Demand forecasting</summary><p>A time-series prototype for predicting business demand.</p></details>
-  </div>
-</section>
-
-<section id="concept" data-mood="concept" class="wrap concept">
-  <p class="tag-line">Product concept from IDEARUSH 1.0, an 8-hour ideathon (2026). Not a built product.</p>
-  <h2>FocusFlow / FocusChain</h2>
-  <p>An AI-powered attention economy for students. Education measures grades, not the effort and attention behind them. We asked: what if focus itself could be measured and rewarded? I was Product Lead and pitch presenter on a 3-person team.</p>
-  <div class="ideas">
-    <div><h3>Focus score</h3><p>A measure of attention quality.</p></div>
-    <div><h3>Proof of focus</h3><p>A concept for verified study effort.</p></div>
-    <div><h3>Rewards</h3><p>Tokens for sustained focus.</p></div>
-    <div><h3>AI analysis</h3><p>Insight into study behaviour.</p></div>
-    <div><h3>Smart desk mode</h3><p>A camera concept for posture, gaze and screen use.</p></div>
-    <div><h3>FocusBand</h3><p>A future wearable idea.</p></div>
-  </div>
-  <p class="road"><b>Roadmap we proposed:</b> mobile/software MVP, then college integration, then wearables. None of it is implemented yet.</p>
-</section>
-
-<section id="path" data-mood="path" class="wrap">
-  <h2>How it's gone so far</h2>
-  <ol class="tl">
-    <li><time>2025–2026</time><h3>Python training</h3><p>Inner Voice &amp; CADD Academy. A 14-week course through a college placement assistance program.</p></li>
-    <li><time>2026</time><h3>Frontend Development Technical Training</h3><p>Crystallize Technologies. A 12-week college Skill Enhancement Program in HTML, CSS and JavaScript. I built InterestVerse.</p></li>
-    <li><time>2026</time><h3>Artificial Intelligence Intern</h3><p>GlowLogics Solutions. Hands-on Python, data analysis, ML and Streamlit prototypes: fraud detection, dynamic pricing, medical image classification, demand forecasting and the PDF RAG chatbot.</p></li>
+<section id="journey" class="sec" data-bg-word="MOMENTUM">
+  <div class="wrap"><p class="mono label">02 — Technical journey</p><h2 class="rv">How it's gone <em>so far.</em></h2></div>
+  <ol class="track" id="track" tabindex="0" aria-label="Timeline, scroll sideways">
+    <li><time class="mono">2025</time><h3>Tech Fest 2K25</h3><p>2nd place, "Decode the Clues, Discover the Treasure", P.E.S. College of Engineering, Mandya.</p></li>
+    <li><time class="mono">2025–2026</time><h3>Python training</h3><p>Inner Voice &amp; CADD Academy. A 14-week course through a college placement assistance program.</p></li>
+    <li><time class="mono">2026</time><h3>Frontend training</h3><p>Crystallize Technologies. A 12-week Skill Enhancement Program in HTML, CSS and JavaScript. I built InterestVerse here.</p></li>
+    <li><time class="mono">2026</time><h3>AI internship</h3><p>GlowLogics Solutions. Python, data analysis, ML and Streamlit prototypes: fraud detection, dynamic pricing, medical image classification, demand forecasting and a PDF RAG chatbot.</p></li>
+    <li><time class="mono">2026</time><h3>IDEARUSH 1.0</h3><p>An 8-hour ideathon. Product Lead and pitch presenter for FocusFlow / FocusChain, on a team of three.</p></li>
+    <li><time class="mono">2026</time><h3>RRCE Ideathon</h3><p>Participated with Team INFRAMIND.</p></li>
+    <li><time class="mono">Nov 2026</time><h3>LEAP AgriTech Hackathon</h3><p>24 hours at GMIT Mandya with Team INFRAMIND. Shortlisted among 137+ teams.</p></li>
   </ol>
 </section>
 
-<section class="wrap cols" data-mood="path">
-  <div>
-    <h2>Toolkit</h2>
-    <dl class="skills">
-      <dt>Frontend</dt><dd>HTML5, CSS3, JavaScript</dd>
-      <dt>Python / backend</dt><dd>Python, Flask, Jinja2, SQLite, SQL</dd>
-      <dt>Data / AI</dt><dd>NumPy, Pandas, Matplotlib, Scikit-learn, XGBoost, TensorFlow/Keras, SentenceTransformers, FAISS, RAG concepts</dd>
-      <dt>Tools</dt><dd>Git, GitHub, VS Code, Jupyter, Google Colab, Streamlit, GitHub Pages</dd>
-      <dt>Learning now</dt><dd>Node.js, Express, PostgreSQL, DSA, deeper Python, AI/ML</dd>
-    </dl>
-  <div>
-    <h2>Recognition</h2>
-    <ul class="plain">
-      <li><b>2nd place</b>, "Decode the Clues, Discover the Treasure", Tech Fest 2K25, P.E.S. College of Engineering, Mandya (2025)</li>
-      <li><b>Product Lead &amp; Pitch Presenter</b>, FocusFlow / FocusChain, IDEARUSH 1.0 (2026)</li>
-      <li><b>Participant</b>, RRCE Ideathon 2026, Team INFRAMIND</li>
+<section id="work" class="wrap sec" data-bg-word="CREATE">
+  <p class="mono label">03 — Projects</p>
+  <h2 class="rv">Selected <em>work.</em></h2>
+  <p class="sub rv">Each project is labelled honestly: what it is, what's real, what's simulated.</p>
+
+  <article class="proj rv" id="p-rag">
+    <div class="shot tilt-card"><div class="ph"><span class="mono">Ask My PDF Bot</span><small>Screenshot: assets/projects/pdf-bot.webp</small></div><img src="assets/projects/pdf-bot.webp" alt="Screenshot of Ask My PDF Bot" loading="lazy" onerror="this.remove()"></div>
+    <div class="info">
+      <p class="mono status">Prototype · live demo</p>
+      <h3>Ask My PDF Bot</h3>
+      <p class="problem">Long documents are slow to search by eye. This lets you ask questions and see exactly which pages the answer came from.</p>
+      <p>A retrieval-augmented question-answering app. It extracts text from a PDF, chunks it, creates embeddings, retrieves the most relevant passages and answers from that context, showing the source pages used.</p>
+      <ul class="tags mono"><li>Python</li><li>Streamlit</li><li>PyMuPDF</li><li>SentenceTransformers</li><li>FAISS</li><li>Gemini / extractive fallback</li></ul>
+      <button class="more mono" aria-expanded="false" aria-controls="d-rag">Case study +</button>
+      <div class="detail" id="d-rag" hidden><p><b>What I built:</b> the full pipeline, from PDF extraction through embedding, vector search and answer generation, wrapped in a Streamlit interface.</p><p><b>Main features:</b> document upload, passage retrieval, context-based answers with page references, and an extractive fallback when no LLM is configured.</p><p><b>Context:</b> built during my AI internship at GlowLogics Solutions.</p></div>
+      <p class="links"><a class="btn solid" href="https://05-pdf-rag-bot.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/varshiniv-dev/05_pdf_rag_bot" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </article>
+
+  <article class="proj flip rv" id="p-quest">
+    <div class="shot tilt-card"><div class="ph"><span class="mono">CodexQuest</span><small>Screenshot: assets/projects/codexquest.webp</small></div><img src="assets/projects/codexquest.webp" alt="Screenshot of CodexQuest" loading="lazy" onerror="this.remove()"></div>
+    <div class="info">
+      <p class="mono status">Frontend project · live</p>
+      <h3>CodexQuest</h3>
+      <p class="problem">Learning to code can feel like homework. What if it felt like progressing through a game?</p>
+      <p>A coding-learning platform built around RPG progression: quests, XP, levels, badges, a leaderboard and dashboard concepts, with the Monaco Editor for writing code in the page. It is a frontend project with no production backend.</p>
+      <ul class="tags mono"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Monaco Editor</li></ul>
+      <button class="more mono" aria-expanded="false" aria-controls="d-quest">Case study +</button>
+      <div class="detail" id="d-quest" hidden><p><b>What I built:</b> the interface, the quest and progression system, and the in-browser editor integration.</p><p><b>Honest scope:</b> progress and leaderboard data are front-end concepts, not a multi-user production service.</p></div>
+      <p class="links"><a class="btn solid" href="https://varshiniv-dev.github.io/codexquest/" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/varshiniv-dev/codexquest" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </article>
+
+  <article class="proj rv" id="p-agri">
+    <div class="shot tilt-card"><div class="ph"><span class="mono">AgriConnect AI</span><small>Screenshot: assets/projects/agriconnect.webp</small></div><img src="assets/projects/agriconnect.webp" alt="AgriConnect AI cover graphic" loading="lazy" onerror="this.remove()"></div>
+    <div class="info">
+      <p class="mono status">Hackathon project · LEAP AgriTech 2026</p>
+      <h3>AgriConnect AI</h3>
+      <p class="problem">Farmers often sell without knowing which market would actually return the most after costs.</p>
+      <p>An agriculture-focused project that connects farmers with markets and recommends markets based on estimated net returns. Built with FastAPI and SQLite by Team INFRAMIND within the 24-hour hackathon window.</p>
+      <ul class="tags mono"><li>Python</li><li>FastAPI</li><li>SQLite</li></ul>
+      <button class="more mono" aria-expanded="false" aria-controls="d-agri">Case study +</button>
+      <div class="detail" id="d-agri" hidden><p><b>Context:</b> LEAP AgriTech Hackathon 2026, GMIT Mandya. Team INFRAMIND was shortlisted among 137+ teams.</p></div>
+      <p class="links"><a class="btn solid" href="hackathon-xi-smoky-18.vercel.app" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/varshiniv-dev/hackathon" target="_blank" rel="noopener">GitHub</a></p>
+      </div>
+  </article>
+
+  <article class="proj flip rv" id="p-bus">
+    <div class="shot tilt-card"><div class="ph"><span class="mono">Campus Transport</span><small>Screenshot: assets/projects/campus-transport.webp</small></div><img src="assets/projects/campus-transport.webp" alt="Screenshot of the Campus Transport Management System" loading="lazy" onerror="this.remove()"></div>
+    <div class="info">
+      <p class="mono status">Prototype · simulated data</p>
+      <h3>Campus Transport Management System</h3>
+      <p class="problem">Campus buses are hard to plan around when you can't see where they are or why they're late.</p>
+      <p>A Flask dashboard prototype exploring simulated bus location updates, traffic, delay estimates, emergency alerts, overspeed and breakdown scenarios. All tracking and emergencies are simulated: there is no real GPS.</p>
+      <ul class="tags mono"><li>Python</li><li>Flask</li><li>SQLite</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+      <p class="links"><a class="btn solid" href="https://campus-transport-bus-tracking-system.onrender.com" target="_blank" rel="noopener">Live demo</a><a class="btn" href="https://github.com/varshiniv-dev/campus-transport-management-system" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </article>
+
+  <article class="proj rv" id="p-iv">
+    <div class="shot tilt-card"><div class="ph"><span class="mono">InterestVerse</span><small>Screenshot: assets/projects/interestverse.webp</small></div><img src="assets/projects/interestverse.webp" alt="Screenshot of InterestVerse" loading="lazy" onerror="this.remove()"></div>
+    <div class="info">
+      <p class="mono status">Frontend concept · live</p>
+      <h3>InterestVerse</h3>
+      <p class="problem">Communities usually form around platforms. This flips it: start from interests.</p>
+      <p>A community platform concept built during my frontend training at Crystallize Technologies. It explores interest-based communities, interactive UI and gamified interaction in a dark visual style.</p>
+      <ul class="tags mono"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+      <p class="links"><a class="btn solid" href="https://varshiniv-dev.github.io/InterestVerse-Community-Platform/" target="_blank" rel="noopener">Live site</a></p>
+    </div>
+  </article>
+
+  <article class="concept rv">
+    <p class="mono status">Product concept · not built</p>
+    <h3>FocusFlow / FocusChain</h3>
+    <p>From IDEARUSH 1.0. An AI-powered attention economy for students: what if focus itself could be measured and rewarded? Ideas we pitched: a focus score, proof of focus, token rewards, AI study analysis, a camera-based smart desk mode and a future wearable. We proposed a roadmap from mobile MVP to college integration to wearables. <b>None of it is implemented yet.</b></p>
+  </article>
+</section>
+
+<section id="lab" class="wrap sec" data-bg-word="EXPERIMENT">
+  <p class="mono label">04 — AI &amp; ML lab</p>
+  <h2 class="rv">Experiments, <em>not products.</em></h2>
+  <p class="sub rv">Learning prototypes from my GlowLogics internship, built on demo or synthetic data where applicable. None are production systems.</p>
+  <div class="lab">
+    <div class="rv"><span class="mono">Prototype</span><h3>Fraud detection</h3><p>Fraud-risk classification and model evaluation.</p></div>
+    <div class="rv"><span class="mono">Prototype</span><h3>Dynamic pricing</h3><p>An educational price-prediction exercise.</p></div>
+    <div class="rv"><span class="mono">Prototype</span><h3>Medical image classification</h3><p>A CNN exercise on demo data. Not a diagnostic system, and not clinically validated.</p></div>
+    <div class="rv"><span class="mono">Prototype</span><h3>Demand forecasting</h3><p>A time-series approach to predicting business demand.</p></div>
+    <div class="rv"><span class="mono">App · live</span><h3>PDF RAG chatbot</h3><p>The most complete of the set. See <a href="#p-rag">Ask My PDF Bot</a>.</p></div>
+  </div>
+</section>
+
+<section id="skills" class="wrap sec" data-bg-word="MASTERY">
+  <p class="mono label">05 — Skills &amp; technologies</p>
+  <h2 class="rv">What I've <em>used.</em></h2>
+  <dl class="skills rv">
+    <dt class="mono">Frontend</dt><dd>HTML5, CSS3, JavaScript</dd>
+    <dt class="mono">Backend</dt><dd>Python, Flask, Jinja2, FastAPI</dd>
+    <dt class="mono">Data &amp; AI</dt><dd>NumPy, Pandas, Matplotlib, Scikit-learn, XGBoost, TensorFlow/Keras, SentenceTransformers, FAISS, RAG fundamentals</dd>
+    <dt class="mono">Databases</dt><dd>SQLite, SQL</dd>
+    <dt class="mono">Tools</dt><dd>Git, GitHub, GitHub Pages, VS Code, Jupyter, Google Colab, Streamlit</dd>
+  </dl>
+  <div class="exploring rv"><p class="mono">Currently exploring</p><p>Node.js · Express · PostgreSQL · React · data structures &amp; algorithms · deeper Python · ML and RAG</p></div>
+</section>
+
+<section id="recognition" class="wrap sec" data-bg-word="MILESTONES">
+  <p class="mono label">06 — Achievements &amp; milestones</p>
+  <h2 class="rv">Recognition, <em>stated plainly.</em></h2>
+  <div class="two">
+    <ul class="ach rv">
+      <li><span class="mono">2025</span><b>2nd place</b> — Decode the Clues, Discover the Treasure, Tech Fest 2K25</li>
+      <li><span class="mono">2026</span><b>Product Lead &amp; Pitch Presenter</b> — FocusFlow / FocusChain, IDEARUSH 1.0</li>
+      <li><span class="mono">2026</span><b>Participant</b> — RRCE Ideathon 2026, Team INFRAMIND</li>
     </ul>
-    <h3 class="gap">Certifications</h3>
-    <ul class="plain small">
-      <li>freeCodeCamp Python Developer (2026)</li>
-      <li>HackerRank Frontend Developer React (2026)</li>
-      <li>Kaggle: Intro to Machine Learning, Intro to Deep Learning</li>
-      <li>Be10X AI Tools / ChatGPT Workshop</li>
-      <li>EF SET English C1 Advanced (68/100)</li>
+    <ul class="ach rv">
+      <li><span class="mono">2026</span><b>Shortlisted</b> among 137+ teams — LEAP AgriTech Hackathon, Team INFRAMIND</li>
+      <li><span class="mono">2026</span><b>AI Intern</b> — GlowLogics Solutions</li>
+      <li><span class="mono">2026</span><b>14-Week Python &amp; 12-Week Frontend Training</b> — Placement &amp; Skill Programs</li>
     </ul>
+  </div>
+</section>
+
+<!-- Interactive Verified Certifications Showcase + Lightbox Modal -->
+<section id="certifications" class="wrap sec" data-bg-word="VERIFIED">
+  <p class="mono label">07 — Verified certifications</p>
+  <h2 class="rv">Credentials you can <em>inspect.</em></h2>
+  <p class="sub rv">Click any certification card to inspect the certificate image and full credential details.</p>
+
+  <div class="cert-grid">
+    <button type="button" class="cert-card rv"
+            data-title="Python Developer Certification"
+            data-issuer="freeCodeCamp"
+            data-date="2026"
+            data-id="FCC-PY-2026"
+            data-img="assets/certs/freecodecamp-python.webp"
+            data-verify="https://www.freecodecamp.org/certification/fcc-5cb87a38-53b0-4183-9f55-250c59e2a74d/python-v9"
+            data-desc="Covers Python fundamentals, data structures, object-oriented programming, algorithms, and practical scripting workflows.">
+      <div class="cert-top">
+        <span class="mono cert-badge">✓ Verified</span>
+        <span class="mono cert-year">2026</span>
+      </div>
+      <h3>Python Developer</h3>
+      <p class="cert-issuer mono">freeCodeCamp</p>
+      <p class="cert-summary">Python programming, data structures, problem solving, and modular code design.</p>
+      <span class="cert-cta mono">Inspect certificate →</span>
+    </button>
+
+    <button type="button" class="cert-card rv"
+            data-title="Frontend Developer (React) Certification"
+            data-issuer="HackerRank"
+            data-date="2026"
+            data-id="HR-REACT-2026"
+            data-img="assets/certs/hackerrank-react.webp"
+            data-verify="https://www.hackerrank.com/certificates/b70b4b2765bf"
+            data-desc="Evaluates component architecture, state management, DOM interaction, and modern frontend UI implementation.">
+      <div class="cert-top">
+        <span class="mono cert-badge">✓ Verified</span>
+        <span class="mono cert-year">2026</span>
+      </div>
+      <h3>Frontend Developer (React)</h3>
+      <p class="cert-issuer mono">HackerRank</p>
+      <p class="cert-summary">Component structure, interactive UI state, and practical frontend development.</p>
+      <span class="cert-cta mono">Inspect certificate →</span>
+    </button>
+
+    <button type="button" class="cert-card rv"
+            data-title="Intro to Machine Learning &amp; Deep Learning"
+            data-issuer="Kaggle"
+            data-date="2026"
+            data-id="KAGGLE-ML-DL-2026"
+            data-img="assets/certs/kaggle-ml-dl.webp"
+            data-verify="https://www.kaggle.com/learn/certification/vxrzh7/intro-to-deep-learning"
+            data-desc="Hands-on coursework covering decision trees, random forests, model validation, neural networks, and TensorFlow/Keras workflows.">
+      <div class="cert-top">
+        <span class="mono cert-badge">✓ Verified</span>
+        <span class="mono cert-year">2026</span>
+      </div>
+      <h3>Intro to ML &amp; Deep Learning</h3>
+      <p class="cert-issuer mono">Kaggle</p>
+      <p class="cert-summary">Supervised learning, validation metrics, and introductory neural networks.</p>
+      <span class="cert-cta mono">Inspect certificate →</span>
+    </button>
+
+    <button type="button" class="cert-card rv"
+            data-title="AI Tools &amp; ChatGPT Workshop"
+            data-issuer="Be10X"
+            data-date="2026"
+            data-id="BE10X-AI-2026"
+            data-img="assets/certs/be10x-ai.webp"
+            data-verify="https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd09971416046"
+            data-desc="Practical session focused on structured prompting, research workflows, and productivity tooling with AI assistants.">
+      <div class="cert-top">
+        <span class="mono cert-badge">✓ Verified</span>
+        <span class="mono cert-year">2026</span>
+      </div>
+      <h3>AI Tools &amp; ChatGPT Workshop</h3>
+      <p class="cert-issuer mono">Be10X</p>
+      <p class="cert-summary">Prompt structuring, workflow acceleration, and applied AI productivity.</p>
+      <span class="cert-cta mono">Inspect certificate →</span>
+    </button>
+
+    <button type="button" class="cert-card rv"
+            data-title="EF SET English Certificate — C1 Advanced"
+            data-issuer="EF SET"
+            data-date="2026"
+            data-id="EFSET-C1-68"
+            data-img="assets/certs/efset-c1.webp"
+            data-verify="https://cert.efset.org/KMgPZ8"
+            data-desc="Standardized English proficiency assessment scored at 68/100, corresponding to CEFR C1 Advanced level.">
+      <div class="cert-top">
+        <span class="mono cert-badge">✓ Verified · 68/100</span>
+        <span class="mono cert-year">2026</span>
+      </div>
+      <h3>English C1 Advanced</h3>
+      <p class="cert-issuer mono">EF SET</p>
+      <p class="cert-summary">CEFR C1 Advanced proficiency (68/100) across reading and comprehension.</p>
+      <span class="cert-cta mono">Inspect certificate →</span>
+    </button>
+  </div>
+</section>
+
+<section id="beyond" class="wrap sec" data-bg-word="WONDER">
+  <p class="mono label">08 — Beyond code</p>
+  <h2 class="rv">A few things that <em>aren't code.</em></h2>
+  <p class="sub rv">Crochet, photography, painting, drawing, singing, reading. This page is a journal; the illustrations below are placeholders until I add the real thing.</p>
+  <div class="gallery">
+    <figure class="g g1 rv"><div class="ph"><span class="mono">Crochet</span></div><img src="assets/gallery/crochet.webp" alt="Decorative crochet-loop illustration" loading="lazy" onerror="this.remove()"><figcaption>Crochet — placeholder art. </figcaption></figure>
+    <figure class="g g2 rv"><div class="ph"><span class="mono">Photography</span></div><img src="assets/gallery/photography.webp" alt="Decorative camera-aperture illustration" loading="lazy" onerror="this.remove()"><figcaption>Photography — placeholder art. </figcaption></figure>
+    <figure class="g g3 rv"><div class="ph"><span class="mono">Painting</span></div><img src="assets/gallery/painting.webp" alt="Decorative brush-stroke illustration" loading="lazy" onerror="this.remove()"><figcaption>Painting — placeholder art.</figcaption></figure>
+    <figure class="g g4 rv"><div class="ph"><span class="mono">Drawing</span></div><img src="assets/gallery/drawing.webp" alt="Decorative sketch-line illustration" loading="lazy" onerror="this.remove()"><figcaption>Drawing — placeholder art. </figcaption></figure>
+    <div class="g g5 note rv"><p class="mono">This month</p><p>Reading: <span class="todo">The subtle art of not giving a f*ck - Mark Manson</span></p><p>On repeat: <span class="todo">Amsham - Aksomaniac</span></p></div>
+  </div>
+</section>
+
+<section id="footprint" class="wrap sec" data-bg-word="PRESENCE">
+  <p class="mono label">09 — Digital footprint</p>
+  <h2 class="rv">Where I <em>build in public.</em></h2>
+  <div class="fp">
+    <div class="rv card"><p class="mono">GitHub · live</p>
+      <p class="big" id="ghStats">varshiniv-dev</p>
+      <p class="small" id="ghSub">Public repositories and followers load from GitHub's open API.</p>
+      <img class="chart" src="https://ghchart.rshah.org/9E1B3B/varshiniv-dev" alt="GitHub contribution chart for varshiniv-dev" loading="lazy" onerror="this.remove()">
+      <a class="btn" href="https://github.com/varshiniv-dev" target="_blank" rel="noopener">Open profile</a></div>
+    <div class="rv card"><p class="mono">LinkedIn</p><p class="small">Training, internship and certification details in one place.</p><a class="btn" href="https://www.linkedin.com/in/varshini-v-cs/" target="_blank" rel="noopener">Open profile</a></div>
+    <div class="rv card"><p class="mono">LeetCode</p><p class="small">Not consistent yet.</p><a class="btn" href="https://leetcode.com/u/2YNRsDEkmP/." target="_blank" rel="noopener">View profile</a></div>
   </div>
 </section>
 </main>
 
-<footer id="contact" class="contact" data-mood="contact">
+<footer id="contact" class="contact" data-bg-word="CONNECT">
   <div class="wrap">
-    <h2>Have an idea, opportunity, or something interesting to build?</h2>
-    <p class="cta"><a class="btn primary mag" href="mailto:varshiniv.dev@gmail.com">varshiniv.dev@gmail.com</a>
-    <a class="btn mag" href="https://www.linkedin.com/in/varshini-v-cs/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn mag" href="https://github.com/varshiniv-dev" target="_blank" rel="noopener">GitHub</a>
-    <a class="btn mag" href="assets/Varshini_V_Resume.pdf" target="_blank" rel="noopener">Resume</a></p>
-    <p class="fine">Varshini V, Mandya, Karnataka. Still learning, still building.</p>
+    <svg class="bf bf-foot" viewBox="0 0 100 80" aria-hidden="true" data-drift="0.05"><use href="#bf"/></svg>
+    <p class="mono label">10 — Contact</p>
+    <h2 class="rv">Have something<br>interesting <em>to build?</em></h2>
+    <p class="cta">
+      <a class="btn solid" href="mailto:varshiniv.dev@gmail.com">varshiniv.dev@gmail.com</a>
+      <button class="btn" id="copy" type="button">Copy email</button>
+      <a class="btn" href="https://www.linkedin.com/in/varshini-v-cs/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/varshiniv-dev" target="_blank" rel="noopener">GitHub</a>
+    </p>
+    <p class="close">Thanks for stopping by. I hope something here made you curious.</p>
+    <p class="fine mono">© <span id="yr">2026</span> Varshini V </p>
   </div>
 </footer>
+
+<!-- Certificate Inspection Modal -->
+<div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" hidden>
+  <div class="cert-backdrop" id="certBackdrop"></div>
+  <div class="cert-dialog" role="document">
+    <button type="button" class="cert-close mono" id="certClose" aria-label="Close certificate preview">Close ✕</button>
+    <div class="cert-modal-grid">
+      <div class="cert-preview-pane">
+        <div class="cert-ph" id="certPlaceholder">
+          <span class="mono" id="certPhName">CERTIFICATE PREVIEW</span>
+          
+        </div>
+        <img id="certModalImg" src="" alt="" hidden>
+      </div>
+      <div class="cert-details-pane">
+        <p class="mono cert-modal-badge">✓ Verified Credential</p>
+        <h3 id="certModalTitle">Certification Title</h3>
+        <dl class="cert-meta mono">
+          <div><dt>Issued by</dt><dd id="certModalIssuer">—</dd></div>
+          <div><dt>Year</dt><dd id="certModalDate">—</dd></div>
+          <div><dt>Credential ID</dt><dd id="certModalId">—</dd></div>
+        </dl>
+        <p class="cert-modal-desc" id="certModalDesc"></p>
+        <div class="cert-modal-actions">
+          <a class="btn solid" id="certModalLink" href="#" target="_blank" rel="noopener">Issuer / Verify link</a>
+          <button type="button" class="btn" id="certDoneBtn">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <script src="script.js"></script>
 </body>
 </html>
